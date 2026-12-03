@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/fda-accessgudid-medical-devices-mcp",
+  "title": "FDA AccessGUDID Medical Devices MCP",
+  "description": "Live NIH/FDA AccessGUDID v3 device lookup, UDI parsing, implantable devices, and GMDN codes.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/fda-accessgudid-medical-devices-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/fda-accessgudid-medical-devices-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fda-accessgudid-medical-devices-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
